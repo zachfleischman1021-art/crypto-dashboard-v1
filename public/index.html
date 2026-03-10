@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crypto Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Crypto Dashboard</h1>
+        <button id="refreshBtn">Refresh</button>
+      </header>
+
+      <section class="card" id="btcCard">
+        <h2>Bitcoin (BTC)</h2>
+        <div class="price-row">
+          <span class="label">Price</span>
+          <span id="btcPrice" class="price">Loading...</span>
+        </div>
+        <div class="price-row">
+          <span class="label">24h</span>
+          <span id="btcChange">--</span>
+        </div>
+        <div class="meta" id="btcMeta"></div>
+      </section>
+
+      <section class="card">
+        <h2>Latest Crypto News</h2>
+        <ul id="newsList" class="news-list">
+          <li>Loading...</li>
+        </ul>
+        <div class="meta" id="newsMeta"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
