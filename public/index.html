@@ -14,16 +14,60 @@
       </header>
 
       <section class="card" id="btcCard">
-        <h2>Bitcoin (BTC)</h2>
+        <h2>Top Coins</h2>
         <div class="price-row">
-          <span class="label">Price</span>
-          <span id="btcPrice" class="price">Loading...</span>
+          <span class="label">Bitcoin (BTC)</span>
+          <span id="btcPrice" class="coin-price">Loading...</span>
         </div>
         <div class="price-row">
-          <span class="label">24h</span>
+          <span class="label">BTC 24h</span>
           <span id="btcChange">--</span>
         </div>
+
+        <div class="price-row">
+          <span class="label">Ethereum (ETH)</span>
+          <span id="ethPrice" class="coin-price">--</span>
+        </div>
+        <div class="price-row">
+          <span class="label">ETH 24h</span>
+          <span id="ethChange">--</span>
+        </div>
+
+        <div class="price-row">
+          <span class="label">Solana (SOL)</span>
+          <span id="solPrice" class="coin-price">--</span>
+        </div>
+        <div class="price-row">
+          <span class="label">SOL 24h</span>
+          <span id="solChange">--</span>
+        </div>
+
         <div class="meta" id="btcMeta"></div>
+      </section>
+
+      <section class="card" id="fngCard">
+        <h2>Fear & Greed Index</h2>
+        <div class="price-row">
+          <span class="label">Index Value</span>
+          <span id="fngValue" class="coin-price">--</span>
+        </div>
+        <div class="price-row">
+          <span class="label">Classification</span>
+          <span id="fngClass">--</span>
+        </div>
+
+        <div class="fng-visual">
+          <div class="fng-bar">
+            <div id="fngFill" class="fng-fill"></div>
+            <div id="fngMarker" class="fng-marker"></div>
+          </div>
+          <div class="fng-scale">
+            <span>0 (Fear)</span>
+            <span>100 (Greed)</span>
+          </div>
+        </div>
+
+        <div class="meta" id="fngMeta"></div>
       </section>
 
       <section class="card">
